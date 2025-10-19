@@ -1,0 +1,11 @@
+shiny
+numpy
+matplotlib
+
+pandas
+scikit-learn
+statsmodels
+seaborn
+plotly
+
+Jinja2
